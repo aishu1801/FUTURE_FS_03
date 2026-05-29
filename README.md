@@ -26,4 +26,4 @@ A modern and responsive Travel Agency Website developed for Future Interns Task 
 https://future-fs-03-rust-kappa.vercel.app/
 
 ## 📂 GitHub Repository
-Paste your repository link here
+https://github.com/aishu1801/FUTURE_FS_03
